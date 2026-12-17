@@ -1,5 +1,5 @@
 # Sternensold – Testversionen
 
-1. Unter **Releases** die neueste `SternensoldStarter.exe` herunterladen und in einen leeren Ordner legen.
-2. Starten (Windows-Warnung: „Weitere Informationen“ → „Trotzdem ausführen“). Der Starter lädt das Spiel und hält es automatisch aktuell.
-3. Pilotennamen und Server-Adresse eintragen → **Beitreten**.
+1. Unter **Releases** die `SternensoldLauncher.exe` herunterladen (einmalig) und irgendwo ablegen, z. B. auf dem Desktop.
+2. Starten (Windows-Warnung: „Weitere Informationen“ → „Trotzdem ausführen“) und den Installationsordner wählen – das Spiel wird automatisch geladen.
+3. Immer über den Launcher starten: Er prüft vorher auf neue Versionen. **Einzelspieler** oder Server-Adresse eintragen → **Server beitreten**.
